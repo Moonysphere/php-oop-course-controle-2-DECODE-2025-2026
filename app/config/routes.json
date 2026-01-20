@@ -1,0 +1,7 @@
+[
+  {
+    "path": "/api/",
+    "method": "DELETE",
+    "controller": "API\\DeleteAPIController"
+  }
+]
